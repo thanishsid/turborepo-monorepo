@@ -1,0 +1,10 @@
+/* Component-level styles for the UI package */
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2e77b6;
+  --color-primary-foreground: #e9f4f9;
+
+  --color-secondary: #e9f4f9;
+  --color-secondary-foreground: #2e77b6;
+}
